@@ -1,4 +1,4 @@
-*Course assignment**
+**Course assignment**
 
 If any questions, please contact me.(Wechat(recommended) or my mailbox(baotong@smail.nju.edu.cn))
 
