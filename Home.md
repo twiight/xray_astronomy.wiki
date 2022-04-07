@@ -77,7 +77,7 @@ For example, in my situation, there is a sub-directory called "x86_64-apple-darw
 
 Add the code above in your .cshrc or .zshrc or .bashrc file. Normally they should lie in your home directory.
 
-Well, this step is very unfriendly to the rookie. Let me know if any questions. I would update the markdown blog according to your feedback.
+This step is very unfriendly to the rookie. Let me know if any questions. I would update the markdown blog according to your feedback.
 
 ### 1.5 Check
 run `heainit` in your prompt. The shell must be set in advance.
