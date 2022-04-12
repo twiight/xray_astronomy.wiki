@@ -50,8 +50,9 @@ This STEP depends on your computer's environment.
 cd /usr/local  ##or any other directory you prefer
 sudo tar zxvf /path/to/the/downloaded/file/heasoft-6.26src.tar.gz ##modify your directory and file name
 ```
-### 1.3 Install Prerequisite packages (For Mac users)
-（1）Install homebrew (mirror version)
+### 1.3 Install Prerequisite packages 
+
+(1) Install homebrew (mirror version) (only for Mac users)
 ```shell
 /bin/zsh -c "$(curl -fsSL https://gitee.com/cunkai/HomebrewCN/raw/master/Homebrew.sh)"
 ```
@@ -65,6 +66,7 @@ Then install homebrew
 arch -x86_64 /bin/zsh -c "$(curl -fsSL https://gitee.com/cunkai/HomebrewCN/raw/master/Homebrew.sh)"
 ```
  (2) install gcc and perl (assuming your Python has already been installed by anaconda)
+##For Mac users
 ```shell
 brew install gcc
 brew install perl
@@ -73,6 +75,21 @@ Note for M1 users:
 ```shell
 arch -x86_64 /usr/local/bin/brew install gcc
 arch -x86_64 /usr/local/bin/brew install perl
+```
+## For ubuntu users
+```shell
+    sudo apt-get -y install libreadline-dev
+    sudo apt-get -y install libncurses5-dev
+    sudo apt-get -y install ncurses-dev
+    sudo apt-get -y install curl
+    sudo apt-get -y install libcurl4
+    sudo apt-get -y install libcurl4-gnutls-dev
+    sudo apt-get -y install xorg-dev
+    sudo apt-get -y install make
+    sudo apt-get -y install gcc g++ gfortran
+    sudo apt-get -y install perl-modules
+    sudo apt-get -y install python3-dev [or python-dev]
+    sudo apt-get -y install numpy [only needed for the HEASP Python interface]
 ```
 (3)
 Add the following commands in your profile (.zshrc or .bashrc or .cshrc)
@@ -93,7 +110,7 @@ export PERL=/usr/local/bin/perl
 ```
 ### 1.4 Install 
 ```shell
-cd heasoft-6.17/BUILD_DIR
+cd heasoft-6.30/BUILD_DIR
 sudo ./configure
 sudo make
 sudo make install
@@ -104,21 +121,21 @@ This may take a long time, calm down and have a ~~coke~~ coffee.
 
  For users of C Shell variants (csh, tcsh):
 ```shell
-    setenv HEADAS /path/to/your/installed/heasoft-6.26/(PLATFORM)
+    setenv HEADAS /path/to/your/installed/heasoft-6.30/(PLATFORM)
     source $HEADAS/headas-init.csh
 ```
    For users of Bourne Shell (sh, ash, ksh, and bash):
 ```shell
-    export HEADAS=/path/to/your/installed/heasoft-6.26/(PLATFORM)
+    export HEADAS=/path/to/your/installed/heasoft-6.30/(PLATFORM)
     alias heainit=". $HEADAS/headas-init.sh"
 ```
 where (PLATFORM) is a placeholder for the platform-specific string denoting your machine's architecture. You can always find your PLATFORM after the unpack step. There would be a sub-directory named as your PLATFORM.
 
-For example, in my situation, there is a sub-directory called "x86_64-apple-darwin16.4.0" under the "heasoft-6.20".
+For example, in my situation, there is a sub-directory called "x86_64-apple-darwin16.4.0" under the "heasoft-6.30".
 
 Add the code above in your .cshrc or .zshrc or .bashrc file. Normally they should lie in your home directory.
 
-This step is very unfriendly to the rookie. Let me know if any questions. I would update the markdown blog according to your feedback.
+This step is very unfriendly to the rookie. Let me know if any questions. I would update the blog according to your feedback.
 
 ### 1.6 Check
 run `heainit` in your prompt. The shell must be set in advance.
