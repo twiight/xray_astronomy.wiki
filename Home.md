@@ -25,7 +25,6 @@ wget -q -0 /tmp/libpng12.deb http://mirrors.kernel.org/ubuntu/pool/main/libp/lib
 5. Enter csrutil disable.
 6. Enter reboot.
 
-**Note7: Apple M1安装heasoft请参照[这个链接](https://heasarc.gsfc.nasa.gov/docs/software/lheasoft/macos.html)**
 # System requirement
 Linux(Debian, Ubuntu···) or mac OS X.
 
