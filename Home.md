@@ -48,11 +48,11 @@ This STEP depends on your computer's environment.
 ### 1.2 Unpack to the installation directory
 ```shell
 cd /usr/local  ##or any other directory you prefer
-sudo tar zxvf /path/to/the/downloaded/file/heasoft-6.26src.tar.gz ##modify your directory and file name
+sudo tar zxvf /path/to/the/downloaded/file/heasoft-6.30src.tar.gz ##modify your directory and file name
 ```
 ### 1.3 Install Prerequisite packages 
 
-(1) Install homebrew (mirror version) (only for Mac users)
+(1) Install homebrew (mirror version) (required only for Mac users)
 ```shell
 /bin/zsh -c "$(curl -fsSL https://gitee.com/cunkai/HomebrewCN/raw/master/Homebrew.sh)"
 ```
@@ -65,7 +65,8 @@ Then install homebrew
 ```shell
 arch -x86_64 /bin/zsh -c "$(curl -fsSL https://gitee.com/cunkai/HomebrewCN/raw/master/Homebrew.sh)"
 ```
- (2) install gcc and perl (assuming your Python has already been installed by anaconda)
+ (2) Install gcc and perl (assuming your Python has already been installed by anaconda)
+
 ##For Mac users
 ```shell
 brew install gcc
