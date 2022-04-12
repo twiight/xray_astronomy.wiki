@@ -41,7 +41,7 @@ Choose "All" in STEP 2 and click "submit".
 
 Be patient when downloading the compressed file.
 
-After this, please open the link in STEP 3 ([mac OS](https://heasarc.gsfc.nasa.gov/docs/software/lheasoft/macos.html) or [Ubuntu](https://heasarc.gsfc.nasa.gov/docs/software/lheasoft/ubuntu.html)) and install the Prerequisite packages.
+After this, please open the link in STEP 3 ([mac OS](https://heasarc.gsfc.nasa.gov/docs/software/lheasoft/macos.html) or [Ubuntu](https://heasarc.gsfc.nasa.gov/docs/software/lheasoft/ubuntu.html)) and install the Prerequisite packages (or read the tutorials in 1.3).
 This STEP depends on your computer's environment.
 
 ### 1.2 Unpack to the installation directory
