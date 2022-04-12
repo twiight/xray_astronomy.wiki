@@ -50,13 +50,12 @@ This STEP depends on your computer's environment.
 cd /usr/local  ##or any other directory you prefer
 sudo tar zxvf /path/to/the/downloaded/file/heasoft-6.26src.tar.gz ##modify your directory and file name
 ```
-### 1.3 Install Prerequisite packages
-For Mac users:
-（1）Install homebrew (国内镜像版)
+### 1.3 Install Prerequisite packages (For Mac users)
+（1）Install homebrew (mirror version)
 ```shell
 /bin/zsh -c "$(curl -fsSL https://gitee.com/cunkai/HomebrewCN/raw/master/Homebrew.sh)"
 ```
- For the M1/ARM architecture
+ Note for the M1/ARM architecture
 First 
 ```shell
 sudo softwareupdate --install-rosetta
@@ -65,20 +64,20 @@ Then install homebrew
 ```shell
 arch -x86_64 /bin/zsh -c "$(curl -fsSL https://gitee.com/cunkai/HomebrewCN/raw/master/Homebrew.sh)"
 ```
- (2) 
+ (2) install gcc and perl (assuming your Python has already been installed by anaconda)
 ```shell
 brew install gcc
 brew install perl
 ```
-For M1 users:
+Note for M1 users:
 ```shell
 arch -x86_64 /usr/local/bin/brew install gcc
 arch -x86_64 /usr/local/bin/brew install perl
 ```
 (3)
 Add the following commands in your profile (.zshrc or .bashrc or .cshrc)
- For users of C Shell variants (csh, tcsh):
 
+For users of C Shell variants (csh, tcsh):
 ```shell
 setenv CC /usr/local/bin/gcc-11
 setenv CXX /usr/local/bin/g++-11
