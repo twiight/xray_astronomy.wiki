@@ -66,7 +66,7 @@ arch -x86_64 /bin/zsh -c "$(curl -fsSL https://gitee.com/cunkai/HomebrewCN/raw/m
 ```
  (2) Install gcc and perl (assuming your Python has already been installed by anaconda)
 
-##For Mac users
+## For Mac users
 ```shell
 brew install gcc
 brew install perl
