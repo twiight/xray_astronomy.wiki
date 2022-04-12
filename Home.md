@@ -79,18 +79,18 @@ arch -x86_64 /usr/local/bin/brew install perl
 ```
 ## For ubuntu users
 ```shell
-    sudo apt-get -y install libreadline-dev
-    sudo apt-get -y install libncurses5-dev
-    sudo apt-get -y install ncurses-dev
-    sudo apt-get -y install curl
-    sudo apt-get -y install libcurl4
-    sudo apt-get -y install libcurl4-gnutls-dev
-    sudo apt-get -y install xorg-dev
-    sudo apt-get -y install make
-    sudo apt-get -y install gcc g++ gfortran
-    sudo apt-get -y install perl-modules
-    sudo apt-get -y install python3-dev [or python-dev]
-    sudo apt-get -y install numpy [only needed for the HEASP Python interface]
+sudo apt-get -y install libreadline-dev
+sudo apt-get -y install libncurses5-dev
+sudo apt-get -y install ncurses-dev
+sudo apt-get -y install curl
+sudo apt-get -y install libcurl4
+sudo apt-get -y install libcurl4-gnutls-dev
+sudo apt-get -y install xorg-dev
+sudo apt-get -y install make
+sudo apt-get -y install gcc g++ gfortran
+sudo apt-get -y install perl-modules
+sudo apt-get -y install python3-dev [or python-dev]
+sudo apt-get -y install numpy [only needed for the HEASP Python interface]
 ```
 (3)
 Add the following commands in your profile (.zshrc or .bashrc or .cshrc)
