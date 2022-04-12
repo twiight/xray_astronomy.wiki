@@ -50,7 +50,49 @@ This STEP depends on your computer's environment.
 cd /usr/local  ##or any other directory you prefer
 sudo tar zxvf /path/to/the/downloaded/file/heasoft-6.26src.tar.gz ##modify your directory and file name
 ```
-### 1.3 Install 
+### 1.3 Install Prerequisite packages
+For Mac users:
+（1）Install homebrew (国内镜像版)
+```shell
+/bin/zsh -c "$(curl -fsSL https://gitee.com/cunkai/HomebrewCN/raw/master/Homebrew.sh)"
+```
+ For the M1/ARM architecture
+First 
+```shell
+sudo softwareupdate --install-rosetta
+```
+Then install homebrew
+```shell
+arch -x86_64 /bin/zsh -c "$(curl -fsSL https://gitee.com/cunkai/HomebrewCN/raw/master/Homebrew.sh)"
+```
+ (2) 
+```shell
+brew install gcc
+brew install perl
+```
+For M1 users:
+```shell
+arch -x86_64 /usr/local/bin/brew install gcc
+arch -x86_64 /usr/local/bin/brew install perl
+```
+(3)
+Add the following commands in your profile (.zshrc or .bashrc or .cshrc)
+ For users of C Shell variants (csh, tcsh):
+
+```shell
+setenv CC /usr/local/bin/gcc-11
+setenv CXX /usr/local/bin/g++-11
+setenv FC /usr/local/bin/gfortran-11
+setenv PERL /usr/local/bin/perl 
+```
+   For users of Bourne Shell (sh, ash, ksh,zsh and bash):
+```shell
+export CC=/usr/local/bin/gcc-11
+export CXX=/usr/local/bin/g++-11
+export FC=/usr/local/bin/gfortran-11
+export PERL=/usr/local/bin/perl
+```
+### 1.4 Install 
 ```shell
 cd heasoft-6.17/BUILD_DIR
 sudo ./configure
@@ -59,7 +101,7 @@ sudo make install
 ```
 This may take a long time, calm down and have a ~~coke~~ coffee.
 
-### 1.4 Set environment
+### 1.5 Set environment
 
  For users of C Shell variants (csh, tcsh):
 ```shell
@@ -79,7 +121,7 @@ Add the code above in your .cshrc or .zshrc or .bashrc file. Normally they shoul
 
 This step is very unfriendly to the rookie. Let me know if any questions. I would update the markdown blog according to your feedback.
 
-### 1.5 Check
+### 1.6 Check
 run `heainit` in your prompt. The shell must be set in advance.
 
 
