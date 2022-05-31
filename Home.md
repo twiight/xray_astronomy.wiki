@@ -26,7 +26,7 @@ wget -q -0 /tmp/libpng12.deb http://mirrors.kernel.org/ubuntu/pool/main/libp/lib
 6. Enter reboot.
 
 
-**Note7: 根据反馈，Mac M1系统在安装heasoft时会出现如“Configure failed in the AST package”这样的报错，请用文本编辑器（如Vim, Vs Code, textmate等）打开configure文件，在开头写入下列配置（具体路径取决于gcc安装路径）：
+**Note7: 根据反馈，Mac M1系统在安装heasoft时会出现如“Configure failed in the AST package”这样的报错，请用文本编辑器（如Vim, Vs Code, textmate等）打开configure文件，在开头写入下列配置（具体路径取决于gcc安装路径）：**
 ```shell
 export CC=/usr/local/bin/gcc-11
 export CXX=/usr/local/bin/g++-11
